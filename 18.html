@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Elements & Class Toggle</title>
+
+    <style>
+        .box {
+            width: 200px;
+            padding: 20px;
+            margin-top: 10px;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        .active {
+            background-color: lightgreen;
+            color: darkgreen;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<button onclick="createElement()">Create Element</button>
+<button onclick="toggleClass()">Toggle Class</button>
+
+<div id="container"></div>
+
+<script>
+    let box; 
+
+   
+    function createElement() {
+        box = document.createElement("div");
+        box.innerText = "I am a dynamic element";
+        box.className = "box";
+
+        document.getElementById("container").appendChild(box);
+    }
+
+    
+    function toggleClass() {
+        if (box) {
+            box.classList.toggle("active");
+        }
+    }
+</script>
+
+</body>
+</html>

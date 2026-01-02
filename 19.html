@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Event Listeners</title>
+</head>
+<body>
+
+<h2>Event Listener Interaction</h2>
+
+<button id="myBtn">Click Me</button>
+<button id="add">Add Event</button>
+<button id="remove">Remove Event</button>
+
+<p id="msg"></p>
+
+<script>
+    let btn = document.getElementById("myBtn");
+    let msg = document.getElementById("msg");
+
+  
+    function showMessage() {
+        msg.innerHTML = "Button clicked! Event is active.";
+    }
+
+
+    document.getElementById("add").addEventListener("click", function () {
+        btn.addEventListener("click", showMessage);
+        alert("Event Listener Added");
+    });
+
+   
+    document.getElementById("remove").addEventListener("click", function () {
+        btn.removeEventListener("click", showMessage);
+        alert("Event Listener Removed");
+    });
+</script>
+
+</body>
+</html>

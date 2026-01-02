@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background-color: #f0f0f0;
+        }
+
+        header {
+            background: #0077b6;
+            color: white;
+            padding: 15px;
+        }
+
+        nav a {
+            display: block;
+            color: white;
+            background: #0096c7;
+            padding: 10px;
+            text-decoration: none;
+        }
+
+        article {
+            background: white;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #0077b6;
+            color: white;
+            padding: 10px;
+        }
+
+        @media (min-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+        }
+
+        @media (min-width: 900px) {
+            main {
+                display: flex;
+                justify-content: center;
+            }
+
+            article {
+                width: 40%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Responsive Page</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <article>
+            <h2>Welcome</h2>
+            <p>This page adjusts automatically on mobile, tablet, and desktop screens.</p>
+        </article>
+    </main>
+
+    <footer>
+        <p>Created by Sahil</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Functions and Scope in JavaScript</title>
+</head>
+<body>
+
+<h2>User-Defined Functions & Scope Demo</h2>
+<p id="output"></p>
+
+<script>
+   
+    var x = 10;    
+    let y = 20;     
+    const z = 30;   
+
+  
+    function showValues() {
+        var a = 5;      
+        let b = 15;     
+        const c = 25;   
+        let text = "";
+        text += "Inside function:<br>";
+        text += "a = " + a + "<br>";
+        text += "b = " + b + "<br>";
+        text += "c = " + c + "<br>";
+
+        document.getElementById("output").innerHTML = text;
+    }
+
+    showValues();
+
+    {
+        var m = 100;   
+        let n = 200;   
+        const p = 300; 
+    }
+
+   
+    document.getElementById("output").innerHTML += "<br>Outside block:<br>";
+    document.getElementById("output").innerHTML += "m = " + m + "<br>";
+</script>
+
+</body>
+</html>

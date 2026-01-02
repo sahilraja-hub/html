@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div and Span Example</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        .header {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .nav {
+            background-color: #0096c7;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .nav span {
+            color: white;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        .main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: white;
+            border: 2px solid #0077b6;
+            border-radius: 8px;
+            width: 250px;
+            margin: 10px;
+            padding: 15px;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+
+        .footer {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>My Simple Web Page</h1>
+    </div>
+
+    <div class="nav">
+        <span>Home</span>
+        <span>About</span>
+        <span>Services</span>
+        <span>Contact</span>
+    </div>
+
+    <div class="main">
+        <div class="box">
+            <h2>About Me</h2>
+            <p>Hello, I'm <span class="highlight">Saksham</span>. I love web design and coding!</p>
+        </div>
+
+        <div class="box">
+            <h2>My Skills</h2>
+            <p>
+                I know <span class="highlight">HTML</span>,
+                <span class="highlight">CSS</span>,
+                and <span class="highlight">JavaScript</span>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>

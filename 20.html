@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Element Manipulation</title>
+</head>
+<body>
+
+<h2>JavaScript Element Manipulation</h2>
+
+<button onclick="addElement()">Add Element</button>
+<button onclick="modifyElement()">Modify Element</button>
+<button onclick="removeElement()">Remove Element</button>
+
+<div id="container"></div>
+
+<script>
+    let container = document.getElementById("container");
+    let box;
+
+    // Append (Create + Add child)
+    function addElement() {
+        box = document.createElement("p");
+        box.innerText = "This is a new element";
+        container.appendChild(box);
+    }
+
+    // Modify child element
+    function modifyElement() {
+        if (box) {
+            box.innerText = "Element modified using JavaScript";
+            box.style.color = "blue";
+        }
+    }
+
+    // Remove child element
+    function removeElement() {
+        if (box) {
+            container.removeChild(box);
+            box = null;
+        }
+    }
+</script>
+
+</body>
+</html>
